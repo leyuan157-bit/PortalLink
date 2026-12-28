@@ -37,3 +37,10 @@
 /client/support.png
 *.local.*
 *.private.*
+!/build-en.ps1
+!/English.json
+!/README.en.md
+!/guide.en.html
+!/docs/position-en.png
+!/docs/control-en.png
+!/docs/setup-en.png

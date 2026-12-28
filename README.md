@@ -1,5 +1,7 @@
 # 传送门 Link
 
+[English](README.en.md) · 中文简体 · [下载 / Downloads](https://github.com/leyuan157-bit/PortalLink/releases)
+
 **一套键鼠，双屏随行。** 把两台 Windows 电脑放在一起，鼠标越过相邻的屏幕边缘，键盘就跟过去。拖着文件时，在彩条上松手即可发送。
 
 Windows x64 · 0.3.2 体验版 · [GPL-3.0-only](LICENSE)
@@ -8,6 +10,10 @@ Windows x64 · 0.3.2 体验版 · [GPL-3.0-only](LICENSE)
   <img src="docs/position.png" width="46%" alt="配对时可以选左边、右边、上方、下方">
   <img src="docs/control.png" width="46%" alt="面板显示屏幕位置、连接状态与两路延迟">
 </p>
+
+## 选择语言
+
+在[发行页面](https://github.com/leyuan157-bit/PortalLink/releases)选择中文版或英文版。两个版本可以互相配对，每台电脑只装一种。切换同版本的显示语言时，请先退出程序，妥善备份当前账户下的 `%LOCALAPPDATA%\PortalLink`，卸载原版后安装另一种语言。英文版的构建方法见 [English](README.en.md)。
 
 ## 连上两台电脑
 

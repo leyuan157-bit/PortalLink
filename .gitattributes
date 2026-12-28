@@ -1,9 +1,13 @@
+# Keep source bytes identical in GitHub uploads, Windows checkouts and archives.
 * text=auto
-*.cs text eol=crlf
-*.ps1 text eol=crlf
+.gitattributes -text
+.gitignore -text
+*.cs -text diff=csharp
+*.ps1 -text
+*.manifest -text
 *.md text eol=lf
 *.html text eol=lf
-*.manifest text eol=crlf
+*.json text eol=lf
 LICENSE text eol=lf
 *.ico binary
 *.png binary
