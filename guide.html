@@ -1,0 +1,36 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>传送门 Link · 快速开始</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#172541;font:16px/1.75 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}main{max-width:1100px;padding:28px 28px 68px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:10px 0 24px;color:#4b5cdb;font-weight:700;gap:12px}header b{font-size:21px;color:#172541}header span{font-size:13px;border-radius:18px;background:#e5eaff;padding:4px 14px}article,section{padding:32px 36px;border-radius:24px;background:white;border:1px solid #dfe6f4;margin-bottom:20px;break-inside:avoid}
+article{display:grid;grid-template-columns:1fr 45%;align-items:center;gap:35px}article:first-of-type{background:linear-gradient(118deg,#fff 12%,#ebeeff 67%,#e1f6f6)}h1,h2{letter-spacing:-.02em;margin:8px 0 18px;line-height:1.32}h1{font-size:clamp(26px,3.5vw,39px)}h2{font-size:25px}p{margin:10px 0;color:#485979}b,strong{color:#293c5f}small{font-size:13px;color:#566888}em{font-style:normal;color:#4b5cdb;font-weight:bold;font-size:14px}img{max-width:100%;border-radius:12px;box-shadow:0 10px 32px #25366d14}a{color:#4156c7;text-decoration:underline;text-underline-offset:3px}
+figure{margin:0}figcaption{font-size:12px;color:#64718b;text-align:center;margin-top:5px}kbd{font-family:inherit;font-weight:bold;display:inline-block;background:#eaf0ff;color:#334dba;padding:0 6px;border-radius:6px}
+aside{background:#e2f6f4;border-radius:12px;padding:15px 19px;color:#186760;margin:17px 0 0}footer{color:#637392;text-align:center;font-size:13px}.note{font-size:14px;color:#79531f} @media(max-width:760px){main{padding:14px}article,section{padding:22px}article{grid-template-columns:1fr;gap:16px}header span{font-size:11px}}@media print{article,section{padding:16px}main{padding:0}body{font-size:13px}}
+</style>
+<main><header><b>传送门 Link</b><span>免费体验版　0.3.2　/　Windows 11 x64</span></header>
+<article><div><em>01　安装传送门 Link</em><h1>一套键鼠，<br>双屏随行</h1><p>在两台电脑上分别双击 <b>PortalLink-Setup-0.3.2-x64.exe</b>，按提示安装到当前账户。可以勾选安装后启动，也可以从 Windows 开始菜单打开「传送门 Link」。</p>
+<p>公开版不安装系统服务，只在你选中的本地网络通信。</p><p class="note">本体验版未签名。请确认文件来源，遇到系统或单位策略阻止时请停止，保留原有保护设置。</p></div>
+<figure><img alt="安装器，可选择完成后启动" src="@setup"></figure></article>
+<article><div><em>02　选择位置与网络</em><h2>左右并排，或上下摆放</h2>
+<p>两台各选自己的位置。上下摆放时，上机选「这台在上方」，下机选「这台在下方」。上下模式需要两边都使用 0.3.2 或更新版本。</p>
+<p><b>同一局域网</b>　两台选择能在同一 IPv4 网段互相访问的网卡。访客 Wi-Fi 或启用设备隔离的网络可能无法连接。</p>
+<p><b>一根网线</b>　把两台电脑的空闲以太网口相连。等待 Windows 分配地址，点「刷新」，各自选有线网卡。原有上网连接可保留。两端使用自动寻址时，可能看到 <b>169.254</b> 开头的地址，可参考<a href="https://learn.microsoft.com/windows-server/troubleshoot/how-to-use-automatic-tcpip-addressing-without-a-dh">微软自动寻址说明</a>。</p>
+<p>两边都点「开始配对」，通常不用填地址。若插线后仍没有可用网卡，请检查网线、网口和自动获取地址设置。程序不会自行修改网卡、路由或防火墙。</p></div>
+<figure><img alt="选择屏幕位置及网络" src="@position"><figcaption>图中地址是示例，请使用自己电脑显示的地址。</figcaption></figure></article>
+<article><div><em>03　核对后再信任</em><h2>只配对你眼前的电脑</h2>
+<p>两台同时显示的 <b>8 位数字必须完全一致</b>。数字不同、没有另一台电脑在场或不认识请求来源时，点「取消配对」。不用把数字发给任何人。</p>
+<p>确认愿意开放的功能，再分别点「数字一致，信任并配对」。授权键鼠共享后，对方可以操作你的普通解锁桌面。剪贴板、自动收文件和同步锁屏默认关闭。</p>
+<p>配对保存在本机，正常重启后再打开 Link 即可重新连接。如要调整两台电脑的相对位置，在两台的面板各点一次「解除配对」，再按新位置配对。</p></div><figure><img alt="首次配对的核对数字与可选权限" src="@confirm"><figcaption>每次重新配对都会生成新的核对数字。</figcaption></figure></article>
+<article><div><em>04　日常使用</em><h2>鼠标越过彩条，文件松在彩条上</h2>
+<p>把鼠标移过两台电脑相邻的屏幕边缘，键盘跟着鼠标切换。上下摆放时，上机向下穿出，下机向上返回。拖文件时在横向彩条上松开，无需越过任务栏。需要立即收回时按 <kbd>Ctrl + Alt + Esc</kbd>。只能操作普通桌面，锁屏、管理员窗口或系统授权提示请用本机输入设备。</p>
+<p>两边都打开剪贴板同步后，新复制的文字和小图片才会同步。支持不超过 512 KiB 的文本或 PNG 数据。请避免复制敏感内容，未标记的密码也可能同步。</p>
+<p>接收方先打开「接收配对电脑的文件」。把文件拖到彩条上松开即可发送，悬停可看进度。默认保存在桌面的「传送门收件箱」。也可选「直接放到桌面」。断线后未完成的文件需重发。</p>
+<aside>双击托盘图标可查看实际往返延迟、改指针速度或切换网卡。关闭面板仍会运行。可用「暂停共享」暂时断开，或点「退出程序」完全结束。</aside></div><figure><img alt="连接面板" src="@control"><figcaption>未连接时延迟显示为横线。连接后分别显示实时数值。</figcaption></figure></article>
+<section><h2>连接不上时</h2><p><b>发现不到对方</b>　两台应选一左一右或一上一下，并选择相通的网卡。在右边或下方电脑的「对方 IPv4」里填写左边或上方电脑的地址。另一台留空，两边重新开始配对。</p>
+<p><b>地址正确仍连不上</b>　请确认两边网络允许设备互访。自动发现使用 UDP 45750，首次配对使用 TCP 45751，键鼠和剪贴板使用 TCP 45752，文件使用 TCP 45753。只在受信任、获准的网络上使用。如有 Windows 联网权限提示请根据网络规定处理，不需要把端口开放到互联网。</p>
+<p><b>换网或拔线</b>　程序只在选中的网卡上重连。要从独立网线换到 Wi-Fi，请等文件传完，将鼠标移回本机，两边分别点「更换网络」。本版本无云中转，不能直接跨公网使用。</p>
+<p><b>已有其他传送门</b>　如果有另一套传送门在运行，Link 会停止启动以免抢占键鼠。两套程序的配置相互独立。</p></section>
+<section><h2>数据、权限与卸载</h2>
+<p>程序不使用云端账号或收款服务，未接入使用统计。设备发现会在选定的本地网络发送发现消息。配对后，键鼠、剪贴板和文件通过加密连接传输。已标记私密的剪贴板内容会跳过。开启接收文件后不逐个弹窗，文件不会自动执行。</p>
+<p>配对信息、网卡标识、设备地址和偏好由 Windows 当前用户加密保存。要彻底停用，请先在两台面板各自「解除配对」，关闭返回的配对窗口，再从 Windows 设置的「应用 → 已安装的应用」卸载。直接卸载会保留配对和偏好以便重装。已收到的文件由你自行管理。</p>
+<p>本体验版已做模拟及本地回环测试，仍需不同 Windows 设备的实际安装和联网验证。初次使用请保留两台本机各自的操作方式，先用不敏感的样例测试。</p></section>
+<section><h2>开源许可</h2><p>传送门 Link 0.3.2 使用 <a href="LICENSE.txt">GNU GPL v3.0</a>（仅此版本）。本程序不提供担保。<a href="PortalLink-0.3.2-source.zip">下载对应源码与构建脚本</a>。分享本发行包时，请将许可和源码一并提供给接收者。</p></section>
+<footer>传送门 Link　·　0.3.2　·　本地直连免费体验版</footer></main></html>
